@@ -69,7 +69,7 @@ h1{font-family:"Instrument Serif",Georgia,serif;font-weight:400;font-size:clamp(
 </div>
 
 <style>
-footer{padding:0 max(5vw,18px) clamp(16px,3vw,32px);display:grid;gap:8px}
+footer{padding:0 max(5vw,18px) clamp(16px,3vw,32px);display:grid;gap:6px}
 .meter{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 12px;align-items:center;font-weight:700}
 .lg{grid-column:2;justify-self:end;font-size:13px;font-weight:500;opacity:.75;white-space:nowrap}
 .bar{position:relative;height:18px;box-shadow:inset 0 0 0 2px var(--ink)}
@@ -81,7 +81,7 @@ footer{padding:0 max(5vw,18px) clamp(16px,3vw,32px);display:grid;gap:8px}
 
 </style>
 <footer>
-  <div class="meter"><span id="flameL">Flamme</span><div class="bar"><span class="zone"></span><i id="heat"></i></div><span id="legendR" class="lg">Z'heiss</span></div>
+  <div class="meter"><span id="flameL">Flamme</span><div class="bar"><span class="zone"></span><i id="heat"></i></div></div>
   <div class="legend"><span id="msg">Druck irgendwo zum Ufheize.</span></div>
 </footer>
 </div>
@@ -130,14 +130,13 @@ const TEXT={
   bestNone:"Bestwert: no keine",
   best:"Bestwert:",
   flame:"Flamme",
-  legend:"Z'heiss",
   /* Statuszeile */
   sStart:"Druck irgendwo zum Ufheize.",
   sHeat:"S zündet! S Wasser isch no am Ufheize.",
   sRise:"Ueppa! De Kaffi stiiigt.",
   sHot:"Z'heiss! Das git e Sauerei!",
   sOff:"Flamme weg. S tuet no chli nahstiige.",
-  sDone:"Fixfertig.",
+  sDone:"Fertig!",
   /* Resultate: [Titel, Text] */
   rOver:["Überchocht!","Pfuitüüfel, Kaffi überall ufem Herd. Lass no früener los, Richi."],
   rBitter:["Bitter und biz grusig.","Z'viel Füüür. De Kaffi isch der bim Ufstiige verbrennt."],
@@ -374,7 +373,7 @@ $('rewatch').onclick=rollCredits;
 showBest();
 /* fill static texts */
 document.title=TEXT.title;
-for(const [id,k] of [['h1','title'],['sub','intro'],['flameL','flame'],['legendR','legend'],['msg','sStart'],['bAgain','bAgain'],['bRoll','bRoll'],['skip','skip'],['again','bBrewAgain'],['rewatch','bRewatch']]){const el=$(id);if(el)el.textContent=TEXT[k]}
+for(const [id,k] of [['h1','title'],['sub','intro'],['flameL','flame'],['msg','sStart'],['bAgain','bAgain'],['bRoll','bRoll'],['skip','skip'],['again','bBrewAgain'],['rewatch','bRewatch']]){const el=$(id);if(el)el.textContent=TEXT[k]}
 }
 </script>
 </body>
