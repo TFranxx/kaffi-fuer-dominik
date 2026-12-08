@@ -8,7 +8,7 @@
 <meta name="claude:search" content="Ein kleines Browserspiel: Kaffee in einer Kanne in Pixel-Art brühen, gedrückt halten heizt die Gasflamme an, loslassen nimmt die Kanne vom Herd, Ziel ist die gelbe Linie. Danach läuft ein Filmabspann mit einer Nachricht. Terrakottabrauner Grund, Aluminium-Kanne, Serifenschrift für Titel. Abschiedskarte als Minispiel.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@500;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Instrument+Sans:ital,wght@1,400;1,500&family=Inter+Tight:wght@500;700;800&display=swap" rel="stylesheet">
 <style>
 /* VOICE: trocken und warm, ein Abschied unter Kollegen, keine Party
    IDEA: der Herd in der Büroküche mit der Kaffeekanne, danach das Ende eines alten Films
@@ -99,7 +99,7 @@ footer{padding:0 max(5vw,18px) clamp(16px,3vw,32px);display:grid;gap:8px}
 .q span{display:block;margin-top:8px;font-size:15px;opacity:.6}
 .tail{margin:96px 0 0;font-size:15px;opacity:.6}
 .end{display:grid;justify-items:center;gap:24px;margin:120px auto 0;max-width:30em}
-.end .msg{margin:0;font-size:clamp(20px,4.6vw,26px);line-height:1.35;font-weight:500;text-wrap:pretty}
+.end .msg{margin:0;font-family:"Instrument Sans","Inter Tight",system-ui,sans-serif;font-style:italic;font-size:clamp(20px,4.6vw,26px);line-height:1.35;font-weight:400;text-wrap:pretty;white-space:pre-line}
 .end .sig{margin:-8px 0 0;font-size:16px;font-weight:700}
 #fin{position:absolute;left:0;right:0;bottom:calc(20px + env(safe-area-inset-bottom));display:flex;justify-content:center;padding:0 24px;opacity:0;pointer-events:none;transition:opacity 1.2s}
 #fin .row{width:100%;max-width:520px}
@@ -156,7 +156,7 @@ const TEXT={
   ],
   tail:"D Pixel sind mit p5.js zeichnet.",
   /* Schlusskarte nach dem Abspann */
-  message:"Liebe Dominik, danke für die gemeinsami Ziit im Team, für dini kreativi Arbeit, Expertise und alli tolle Ustüüsch. Ufem wiitere Weg wünschemer dir alles Gueti und vill Erfolg!",
+  message:"Liebe Dominik,\ndanke für die gemeinsami Ziit, dini kreativi Arbeit, Expertise und de tolli Ustusch. Ufem wiitere Weg wünschemer dir alles Gueti und vill Erfolg!",
   signature:"Digital Solutions & Linkgroup",
   bBrewAgain:"Nomal en Kaffi ufheize",
   bRewatch:"Abspann nomal zeige"
